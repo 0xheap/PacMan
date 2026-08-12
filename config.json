@@ -1,0 +1,27 @@
+{
+    # --- Pac-Man config file ---
+    # Lines starting with # are comments — your loader must strip them
+    # before calling json.loads(), since plain JSON doesn't support comments.
+
+    "highscore_filename": "highscores.json",
+
+    # Global defaults — applied unless a level overrides them
+    "lives": 3,
+    "points_per_pacgum": 10,
+    "points_per_super_pacgum": 50,
+    "points_per_ghost": 200,
+    "level_max_time": 90,
+
+    "levels": [
+        { "width": 21, "height": 21, "pacgum": 42, "seed": 42 },
+        { "width": 21, "height": 21, "pacgum": 42, "seed": null },
+        { "width": 23, "height": 23, "pacgum": 48, "seed": null },
+        { "width": 23, "height": 23, "pacgum": 48, "seed": null },
+        { "width": 25, "height": 25, "pacgum": 54, "seed": null },
+        { "width": 25, "height": 25, "pacgum": 54, "seed": null },
+        { "width": 27, "height": 27, "pacgum": 60, "seed": null },
+        { "width": 27, "height": 27, "pacgum": 60, "seed": null },
+        { "width": 29, "height": 29, "pacgum": 66, "seed": null },
+        { "width": 29, "height": 29, "pacgum": 66, "seed": null }
+    ]
+}
