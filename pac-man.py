@@ -1,5 +1,8 @@
+from src.game import PacMan
+
+
 def main():
-    print("Hello from pacman!")
+    game = PacMan()
 
 
 if __name__ == "__main__":
